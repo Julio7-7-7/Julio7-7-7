@@ -21,7 +21,8 @@ Estudiante de **Ingeniería de Sistemas** en la Facultad Integral del Chaco (UAG
 - 🔭 Desarrollando un **sistema de gestión de Postgrado** (FastAPI + Angular) en producción.
 - 🦷 Creador de **OdontoFICH**, presentado en la feria **INFO-SIS 2026**.
 - 👨‍🏫 Auxiliar de cátedra en la FICH.
-- 🌱 Interesado en arquitectura de software, calidad y buenas prácticas.
+- 🏫 Co-desarrollador del **sistema de gestión de predios y reserva de ambientes** de la FICH.
+- ✅ Trabajo con control de calidad: historias en Jira, QA independiente con evidencia y documentación.
 
 ---
 
@@ -30,7 +31,7 @@ Estudiante de **Ingeniería de Sistemas** en la Facultad Integral del Chaco (UAG
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,angular,ts,js,html,css,sass&perline=9" alt="Lenguajes y frameworks" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=java,php,laravel,react,git,github,linux,vercel,vscode&perline=9" alt="Herramientas" />
+  <img src="https://skillicons.dev/icons?i=java,php,laravel,vue,react,git,github,linux,vercel,vscode&perline=9" alt="Herramientas" />
 </p>
 
 ---
@@ -57,6 +58,17 @@ Estudiante de **Ingeniería de Sistemas** en la Facultad Integral del Chaco (UAG
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>🏫 <a href="https://github.com/ingSaidGS/gestion-reserva-ambientes">Gestión de Predios y Reserva de Ambientes</a></h4>
+      <p>Sistema para gestionar predios, activos y reservas de ambientes de la Facultad Integral del Chaco. Desarrollo en equipo.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
+        <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
       </p>
     </td>
   </tr>
