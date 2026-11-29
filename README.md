@@ -1,0 +1,93 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Julio%20C%C3%A9sar%20Toledo&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Ingenier%C3%ADa%20de%20Sistemas%20%C2%B7%20Desarrollo%20Full%20Stack&descAlignY=56&descSize=18" width="100%" alt="Julio César Toledo" />
+
+<p align="center">
+  <a href="https://github.com/Julio7-7-7">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4FC3F7&center=true&vCenter=true&width=600&lines=Backend+con+FastAPI+%2B+PostgreSQL;Frontend+con+Angular+%2B+TypeScript;Sistemas+en+producci%C3%B3n+(Railway+%C2%B7+Vercel);Calidad%3A+QA%2C+Jira+y+flujo+de+revisi%C3%B3n" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/📍_Camiri,_Bolivia-1f2937?style=for-the-badge" alt="Ubicación" />
+  <img src="https://img.shields.io/badge/🎓_Ingeniería_de_Sistemas-UAGRM_·_FICH-1f2937?style=for-the-badge" alt="Formación" />
+  <img src="https://img.shields.io/badge/💼_Abierto_a_oportunidades-16a34a?style=for-the-badge" alt="Disponible" />
+</p>
+
+---
+
+### 👋 Sobre mí
+
+Estudiante de **Ingeniería de Sistemas** en la Facultad Integral del Chaco (UAGRM). Construyo sistemas web completos, del modelo de datos al despliegue, y trabajo con un flujo ordenado: historias en Jira, revisión de QA independiente y documentación.
+
+- 🔭 Desarrollando un **sistema de gestión de Postgrado** (FastAPI + Angular) en producción.
+- 🦷 Creador de **OdontoFICH**, presentado en la feria **INFO-SIS 2026**.
+- 👨‍🏫 Auxiliar de cátedra en la FICH.
+- 🌱 Interesado en arquitectura de software, calidad y buenas prácticas.
+
+---
+
+### 🛠️ Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,angular,ts,js,html,css,sass&perline=9" alt="Lenguajes y frameworks" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=java,php,laravel,react,git,github,linux,vercel,vscode&perline=9" alt="Herramientas" />
+</p>
+
+---
+
+### 🚀 Proyectos destacados
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎓 Sistema de Gestión de Postgrado</h4>
+      <p>Plataforma web para la gestión académica de programas de postgrado.</p>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+      </p>
+      <sub>🔒 Repositorio privado</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🦷 <a href="https://github.com/Julio7-7-7/OdontoFICH">OdontoFICH</a></h4>
+      <p>Sistema de gestión para consultorio odontológico. Proyecto de la feria INFO-SIS 2026.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📊 Estadísticas
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Julio7-7-7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Julio7-7-7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Lenguajes" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Julio7-7-7&theme=tokyonight&hide_border=true" alt="Racha" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Julio7-7-7/Julio7-7-7/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Julio7-7-7/Julio7-7-7/output/snake.svg" alt="Snake de contribuciones" />
+  </picture>
+</p>
+
+---
+
+### 📫 Contacto
+
+<p align="center">
+  <a href="https://github.com/Julio7-7-7"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <!-- TODO: agregar LinkedIn y email cuando estén definidos -->
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" />
