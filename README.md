@@ -99,7 +99,8 @@ Estudiante de **Ingeniería de Sistemas** en la Facultad Integral del Chaco (UAG
 
 <p align="center">
   <a href="https://github.com/Julio7-7-7"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <!-- TODO: agregar LinkedIn y email cuando estén definidos -->
+  <a href="https://www.linkedin.com/in/julio-cesar-toledo-vaca"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:julio.toledo2300@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" />
