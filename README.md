@@ -1,14 +1,14 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Julio%20C%C3%A9sar%20Toledo&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Ingenier%C3%ADa%20de%20Sistemas%20%C2%B7%20Desarrollo%20Full%20Stack&descAlignY=56&descSize=18" width="100%" alt="Julio César Toledo" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Julio%20C%C3%A9sar%20Toledo&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Ingeniero%20de%20Sistemas%20%C2%B7%20Full%20Stack%20%C2%B7%20DevOps%20%C2%B7%20Calidad&descAlignY=56&descSize=18" width="100%" alt="Julio César Toledo" />
 
 <p align="center">
   <a href="https://github.com/Julio7-7-7">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4FC3F7&center=true&vCenter=true&width=600&lines=Backend+con+FastAPI+%2B+PostgreSQL;Frontend+con+Angular+%2B+TypeScript;Sistemas+en+producci%C3%B3n+(Railway+%C2%B7+Vercel);Calidad%3A+QA%2C+Jira+y+flujo+de+revisi%C3%B3n" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4FC3F7&center=true&vCenter=true&width=600&lines=Backend+con+FastAPI+%2B+PostgreSQL;Frontend+con+Angular+%2B+TypeScript;DevOps%3A+Ubuntu+Server%2C+Railway+%C2%B7+Vercel;Calidad%3A+QA%2C+Jira+e+ISO+9001" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/📍_Camiri,_Bolivia-1f2937?style=for-the-badge" alt="Ubicación" />
-  <img src="https://img.shields.io/badge/🎓_Ingeniería_de_Sistemas-UAGRM_·_FICH-1f2937?style=for-the-badge" alt="Formación" />
+  <img src="https://img.shields.io/badge/🎓_Ingeniero_de_Sistemas-UAGRM_·_FICH-1f2937?style=for-the-badge" alt="Formación" />
   <img src="https://img.shields.io/badge/💼_Abierto_a_oportunidades-16a34a?style=for-the-badge" alt="Disponible" />
 </p>
 
@@ -16,13 +16,15 @@
 
 ### 👋 Sobre mí
 
-Estudiante de **Ingeniería de Sistemas** en la Facultad Integral del Chaco (UAGRM). Construyo sistemas web completos, del modelo de datos al despliegue, y trabajo con un flujo ordenado: historias en Jira, revisión de QA independiente y documentación.
+**Ingeniero de Sistemas** titulado de la Facultad Integral del Chaco (UAGRM). Construyo sistemas web completos, del modelo de datos al despliegue, y trabajo con un flujo ordenado: historias en Jira, revisión de QA independiente y documentación.
 
-- 🔭 Desarrollando un **sistema de gestión de Postgrado** (FastAPI + Angular) en producción.
+- 🔭 Desarrollo y doy soporte al **sistema de gestión de Postgrado** (FastAPI + Angular), en producción.
+- ⚙️ Opero los despliegues con prácticas DevOps: Ubuntu Server, Railway, Vercel, migraciones versionadas y respaldos.
 - 🦷 Creador de **OdontoFICH**, presentado en la feria **INFO-SIS 2026**.
-- 👨‍🏫 Auxiliar de cátedra en la FICH.
+- 👨‍🏫 Auxiliar de cátedra en la FICH y facilitador de cursos en CICIS.
 - 🏫 Co-desarrollador del **sistema de gestión de predios y reserva de ambientes** de la FICH.
 - ✅ Trabajo con control de calidad: historias en Jira, QA independiente con evidencia y documentación.
+- 📐 Formándome como implementador **ISO 9001** (IBNORCA).
 
 ---
 
@@ -31,7 +33,7 @@ Estudiante de **Ingeniería de Sistemas** en la Facultad Integral del Chaco (UAG
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,angular,ts,js,html,css,sass&perline=9" alt="Lenguajes y frameworks" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=java,php,laravel,vue,react,git,github,linux,vercel,vscode&perline=9" alt="Herramientas" />
+  <img src="https://skillicons.dev/icons?i=java,php,laravel,vue,git,github,linux,ubuntu,debian,vercel&perline=10" alt="Herramientas" />
 </p>
 
 ---
@@ -42,7 +44,7 @@ Estudiante de **Ingeniería de Sistemas** en la Facultad Integral del Chaco (UAG
   <tr>
     <td width="50%" valign="top">
       <h4>🎓 Sistema de Gestión de Postgrado</h4>
-      <p>Plataforma web para la gestión académica de programas de postgrado.</p>
+      <p>Plataforma de 11 módulos para la gestión académica de postgrado: API REST de más de 240 endpoints, JWT y permisos por rol.</p>
       <p>
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
         <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
