@@ -27,35 +27,26 @@ Desarrollo y mantengo el **sistema de gestión de la Unidad de Posgrado** de la 
 
 ## 💡 Cómo trabajo
 
-- **La calidad también se programa.** Me estoy formando como implementador ISO 9001, y lo que aprendo de procesos, controles y mejora continua lo llevo al software: los flujos de trabajo de la oficina viven dentro del sistema.
-- **Nada se cierra sin evidencia.** Cada entrega pasa por una revisión de QA independiente en Jira, con pruebas reproducibles, antes de llegar a producción.
-- **Lo que está en producción se cuida.** Migraciones versionadas, respaldos de la base de datos y un checklist antes de cada despliegue.
-- **Documentar es parte del trabajo.** Modelo con UML y PUDS para que otros puedan entender y continuar lo que hago.
+- **La calidad también va en el código.** Me estoy formando en ISO 9001 y mucho de lo que aprendo lo termino aplicando al software. Por ejemplo, los procesos de la oficina ahora viven dentro del sistema.
+- **Si no está probado, no está listo.** Antes de que algo llegue a producción, pasa por una revisión de QA y queda la evidencia en Jira.
+- **Con producción no se juega.** Migraciones ordenadas, respaldos de la base de datos y un checklist antes de cada despliegue.
+- **Documento lo que hago,** con UML y PUDS, para que cualquiera pueda entenderlo y seguirlo después.
 
 ## 🛠️ Con qué trabajo
 
-<table>
-  <tr>
-    <td valign="top" width="33%">
-      <b>⚙️ Backend y APIs</b><br/>
-      Python (FastAPI)<br/>PHP (Laravel)<br/>Java<br/>APIs REST, JWT
-    </td>
-    <td valign="top" width="33%">
-      <b>🎨 Frontend</b><br/>
-      Angular + TypeScript<br/>Vue.js<br/>HTML, SCSS
-    </td>
-    <td valign="top" width="33%">
-      <b>🗄️ Datos e infraestructura</b><br/>
-      PostgreSQL, SQL Server, Supabase<br/>Ubuntu Server, Debian<br/>Railway, Vercel, Git
-    </td>
-  </tr>
-</table>
+**⚙️ Backend y APIs**<br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" /> <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/REST_APIs-4B5563?style=flat-square&logo=swagger&logoColor=white" /> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,angular,ts,postgres,supabase,laravel,vue,java,linux,ubuntu,vercel,git,github&perline=14" alt="Stack" />
-</p>
+**🎨 Frontend**<br/>
+<img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white" />
 
-## 🚀 Proyectos
+**🗄️ Datos**<br/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" /> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+
+**🖥️ Infraestructura y herramientas**<br/>
+<img src="https://img.shields.io/badge/Ubuntu_Server-E95420?style=flat-square&logo=ubuntu&logoColor=white" /> <img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white" /> <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" /> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" />
+
+## 🚀 Proyectos destacados
 
 <table>
   <tr>
@@ -116,12 +107,12 @@ Desarrollo y mantengo el **sistema de gestión de la Unidad de Posgrado** de la 
 
 ## ✉️ Conectemos
 
-Si tenés un proyecto en mente, una oportunidad o simplemente querés charlar de tecnología, escribime:
+¿Tenés un proyecto, una oportunidad o solo querés charlar de tecnología? Escribime.
 
 <p align="center">
-  <a href="https://github.com/Julio7-7-7"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/julio-cesar-toledo-vaca"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:julio.toledo2300@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/julio-cesar-toledo-vaca"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=004182" /></a>
+  <a href="mailto:julio.toledo2300@gmail.com"><img src="https://img.shields.io/badge/Email-Escribime-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=B23121" /></a>
+  <a href="https://github.com/Julio7-7-7?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Mirá_mis_repos-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" />
