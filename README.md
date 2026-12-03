@@ -27,33 +27,36 @@ Desarrollo y mantengo el **sistema de gestión de la Unidad de Posgrado** de la 
 
 ## 💡 Cómo trabajo
 
-Trabajo con Scrum y Kanban, que yo mismo implementé en la unidad donde trabajo. Cada requerimiento entra como una historia en Jira y sigue siempre el mismo camino: lo desarrollo, lo reviso y pasa por un QA independiente que deja evidencia de que funciona. Recién ahí llega a producción, con su migración, su respaldo y su checklist de despliegue.
+Así recorre un requerimiento desde que llega hasta que la gente lo usa:
 
-Me estoy formando en ISO 9001 y eso cambió mi forma de programar: antes de escribir código, entiendo cómo funciona el proceso real de la oficina, y después lo llevo al sistema. También documento con UML y PUDS, doy soporte a los usuarios y los capacito, porque un sistema sirve de verdad cuando la gente lo usa bien.
+1. 🔍 **Entiendo el proceso real.** Antes de programar, veo cómo trabaja la oficina. Esto lo aprendí formándome en ISO 9001.
+2. 📋 **Lo organizo en Jira.** Cada requerimiento se vuelve una historia y avanza con Scrum y Kanban, que yo mismo implementé en la unidad.
+3. 💻 **Lo desarrollo y lo documento.** Backend, frontend y base de datos, con diagramas UML y PUDS.
+4. ✅ **Pasa por QA.** Una revisión independiente lo prueba y deja evidencia de que funciona.
+5. 🚀 **Lo llevo a producción con cuidado.** Con su migración, su respaldo y su checklist de despliegue.
+6. 🤝 **Acompaño a los usuarios.** Doy soporte y capacito, porque un sistema sirve de verdad cuando la gente lo usa bien.
 
 ## 🛠️ Con qué trabajo
 
-**⚙️ Backend y APIs**<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" /> <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/REST_APIs-4B5563?style=flat-square&logo=swagger&logoColor=white" /> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+**⚙️ Backend y APIs**
 
-**🎨 Frontend**<br/>
-<img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/REST_APIs-4B5563?style=flat&logo=swagger&logoColor=white" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white" />
 
-**🗄️ Datos**<br/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" /> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+**🎨 Frontend**
 
-**🖥️ Infraestructura y herramientas**<br/>
-<img src="https://img.shields.io/badge/Ubuntu_Server-E95420?style=flat-square&logo=ubuntu&logoColor=white" /> <img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white" /> <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" /> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" />
+<img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/SCSS-CC6699?style=flat&logo=sass&logoColor=white" />
+
+**🗄️ Datos**
+
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white" />
+
+**🖥️ Infraestructura y herramientas**
+
+<img src="https://img.shields.io/badge/Ubuntu_Server-E95420?style=flat&logo=ubuntu&logoColor=white" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Debian-A81D33?style=flat&logo=debian&logoColor=white" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat&logo=railway&logoColor=white" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white" />
 
 ## 🚀 Proyectos destacados
 
-<p align="center">
-  <img src="assets/card-postgrado.svg" width="100%" alt="Sistema de Gestión de Postgrado" />
-</p>
-<p align="center">
-  <a href="https://github.com/Julio7-7-7/postgrado-backend"><img src="https://img.shields.io/badge/Ver_Backend-FastAPI-0F1B3D?style=for-the-badge&logo=fastapi&logoColor=FBBF24&labelColor=1E3A8A" alt="Ver Backend" /></a>
-  <a href="https://github.com/Julio7-7-7/posgrado-fich-frontend"><img src="https://img.shields.io/badge/Ver_Frontend-Angular-0F1B3D?style=for-the-badge&logo=angular&logoColor=FBBF24&labelColor=1E3A8A" alt="Ver Frontend" /></a>
-</p>
+<p align="center"><img src="assets/card-postgrado.svg" width="100%" alt="Sistema de Gestión de Postgrado" /><br/><a href="https://github.com/Julio7-7-7/postgrado-backend"><img src="assets/btn-backend.svg" width="50%" alt="Ver Backend" /></a><a href="https://github.com/Julio7-7-7/posgrado-fich-frontend"><img src="assets/btn-frontend.svg" width="50%" alt="Ver Frontend" /></a></p>
 
 <p align="center">
   <a href="https://github.com/Julio7-7-7/OdontoFICH"><img src="assets/card-odontofich.svg" width="49%" alt="OdontoFICH" /></a>
@@ -66,7 +69,7 @@ Me estoy formando en ISO 9001 y eso cambió mi forma de programar: antes de escr
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Julio7-7-7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Julio7-7-7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Lenguajes" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Julio7-7-7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=html,css,scss,blade,hack" alt="Lenguajes" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Julio7-7-7&theme=tokyonight&hide_border=true" alt="Racha" />

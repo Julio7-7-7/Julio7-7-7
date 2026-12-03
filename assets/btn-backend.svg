@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="76" viewBox="0 0 450 76">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FBBF24"/><stop offset="1" stop-color="#F59E0B"/></linearGradient></defs>
+<path d="M0 0H450V76H18A18 18 0 0 1 0 58Z" fill="#0B1530"/><path d="M1 0V58A17 17 0 0 0 18 75H450" fill="none" stroke="#FBBF24" stroke-opacity=".35"/>
+<rect x="75.0" y="15" width="300" height="46" rx="23" fill="url(#b)"/>
+<text x="101.0" y="45" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20">👉</text>
+<text x="135.0" y="44" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#0F1B3D">Ver Backend</text>
+<text x="351.0" y="44" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F1B3D" text-anchor="end" opacity=".75">FastAPI  →</text>
+</svg>
