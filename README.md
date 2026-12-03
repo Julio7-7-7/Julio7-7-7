@@ -20,7 +20,7 @@ Soy ingeniero de sistemas full stack. Hago sistemas web de punta a punta, trabaj
 
 ## 🔭 En qué estoy ahora
 
-Desarrollo y mantengo el **sistema de gestión de la Unidad de Posgrado** de la Facultad Integral del Chaco (UAGRM), que hoy está en producción: inscripciones, admisión, notas, pagos y reportes de todos sus programas en un solo lugar.
+Desarrollo y mantengo el **sistema de gestión de la Unidad de Posgrado** de la Facultad Integral del Chaco (UAGRM), que hoy está en producción: la gestión administrativa y académica de todos sus programas (inscripciones, admisión, notas, pagos y reportes) en un solo lugar.
 
 - **Mi rol:** desarrollo completo, desde la base de datos y la API hasta la interfaz y el despliegue.
 - **Además:** administro el servidor, doy soporte a los usuarios y facilito cursos en el CICIS (Centro de Investigación y Capacitación en Informática y Sistemas).
