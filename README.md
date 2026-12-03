@@ -68,8 +68,6 @@ Así recorre un requerimiento desde que llega hasta que la gente lo usa:
 ## 📊 Estadísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Julio7-7-7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Julio7-7-7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=html,css,scss,blade,hack" alt="Lenguajes" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Julio7-7-7&theme=tokyonight&hide_border=true" alt="Racha" />
