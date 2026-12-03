@@ -47,41 +47,18 @@ Me estoy formando en ISO 9001 y eso cambió mi forma de programar: antes de escr
 
 ## 🚀 Proyectos destacados
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🎓 <a href="https://github.com/Julio7-7-7/postgrado-backend">Sistema de Gestión de Postgrado</a></h4>
-      <p>Plataforma de 11 módulos para la gestión académica de postgrado: API REST de más de 240 endpoints, JWT y permisos por rol.</p>
-      <p>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-        <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-        <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" />
-        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-      </p>
-      <p>📂 <a href="https://github.com/Julio7-7-7/postgrado-backend"><b>Backend</b></a> · <a href="https://github.com/Julio7-7-7/posgrado-fich-frontend"><b>Frontend</b></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🦷 <a href="https://github.com/Julio7-7-7/OdontoFICH">OdontoFICH</a></h4>
-      <p>Sistema de gestión para consultorio odontológico. Proyecto de la feria INFO-SIS 2026.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h4>🏫 <a href="https://github.com/Julio7-7-7/gestion-reserva-ambientes">Gestión de Predios y Reserva de Ambientes</a></h4>
-      <p>Sistema de predios, activos y reservas de ambientes de la FICH, con pagos por PagoFácil. Trabajo en equipo; mi parte: documentación PUDS/UML, base de datos en Supabase e integración de pagos.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-        <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/card-postgrado.svg" width="100%" alt="Sistema de Gestión de Postgrado" />
+</p>
+<p align="center">
+  <a href="https://github.com/Julio7-7-7/postgrado-backend"><img src="https://img.shields.io/badge/Ver_Backend-FastAPI-0F1B3D?style=for-the-badge&logo=fastapi&logoColor=FBBF24&labelColor=1E3A8A" alt="Ver Backend" /></a>
+  <a href="https://github.com/Julio7-7-7/posgrado-fich-frontend"><img src="https://img.shields.io/badge/Ver_Frontend-Angular-0F1B3D?style=for-the-badge&logo=angular&logoColor=FBBF24&labelColor=1E3A8A" alt="Ver Frontend" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Julio7-7-7/OdontoFICH"><img src="assets/card-odontofich.svg" width="49%" alt="OdontoFICH" /></a>
+  <a href="https://github.com/Julio7-7-7/gestion-reserva-ambientes"><img src="assets/card-predios.svg" width="49%" alt="Predios y Reserva de Ambientes" /></a>
+</p>
 
 ---
 
