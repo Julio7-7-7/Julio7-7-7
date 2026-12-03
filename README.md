@@ -14,31 +14,48 @@
 
 ---
 
-### 👋 Sobre mí
+## 👋 ¡Hola! Soy Julio
 
-**Ingeniero de Sistemas** titulado de la Facultad Integral del Chaco (UAGRM). Construyo sistemas web completos, del modelo de datos al despliegue, y trabajo con un flujo ordenado: historias en Jira, revisión de QA independiente y documentación.
+Soy ingeniero de sistemas full stack. Hago sistemas web de punta a punta, trabajo también con servidores y calidad, y aprendo lo que haga falta en el camino.
 
-- 🔭 Desarrollo y doy soporte al **sistema de gestión de Postgrado** (FastAPI + Angular), en producción.
-- ⚙️ Opero los despliegues con prácticas DevOps: Ubuntu Server, Railway, Vercel, migraciones versionadas y respaldos.
-- 🦷 Creador de **OdontoFICH**, presentado en la feria **INFO-SIS 2026**.
-- 👨‍🏫 Auxiliar de cátedra en la FICH y facilitador de cursos en CICIS.
-- 🏫 Co-desarrollador del **sistema de gestión de predios y reserva de ambientes** de la FICH.
-- ✅ Trabajo con control de calidad: historias en Jira, QA independiente con evidencia y documentación.
-- 📐 Formándome como implementador **ISO 9001** (IBNORCA).
+## 🔭 En qué estoy ahora
 
----
+Desarrollo y mantengo el **sistema de gestión de la Unidad de Posgrado** de la Facultad Integral del Chaco (UAGRM), que hoy está en producción: inscripciones, admisión, notas, pagos y reportes de todos sus programas en un solo lugar.
 
-### 🛠️ Stack
+- **Mi rol:** desarrollo completo, desde la base de datos y la API hasta la interfaz y el despliegue.
+- **Además:** administro el servidor, doy soporte a los usuarios y facilito cursos en CICIS.
+
+## 💡 Cómo trabajo
+
+- **La calidad también se programa.** Me estoy formando como implementador ISO 9001, y lo que aprendo de procesos, controles y mejora continua lo llevo al software: los flujos de trabajo de la oficina viven dentro del sistema.
+- **Nada se cierra sin evidencia.** Cada entrega pasa por una revisión de QA independiente en Jira, con pruebas reproducibles, antes de llegar a producción.
+- **Lo que está en producción se cuida.** Migraciones versionadas, respaldos de la base de datos y un checklist antes de cada despliegue.
+- **Documentar es parte del trabajo.** Modelo con UML y PUDS para que otros puedan entender y continuar lo que hago.
+
+## 🛠️ Con qué trabajo
+
+<table>
+  <tr>
+    <td valign="top" width="33%">
+      <b>⚙️ Backend y APIs</b><br/>
+      Python (FastAPI)<br/>PHP (Laravel)<br/>Java<br/>APIs REST, JWT
+    </td>
+    <td valign="top" width="33%">
+      <b>🎨 Frontend</b><br/>
+      Angular + TypeScript<br/>Vue.js<br/>HTML, SCSS
+    </td>
+    <td valign="top" width="33%">
+      <b>🗄️ Datos e infraestructura</b><br/>
+      PostgreSQL, SQL Server, Supabase<br/>Ubuntu Server, Debian<br/>Railway, Vercel, Git
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,angular,ts,js,html,css,sass&perline=9" alt="Lenguajes y frameworks" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=java,php,laravel,vue,git,github,linux,ubuntu,debian,vercel&perline=10" alt="Herramientas" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,angular,ts,postgres,supabase,laravel,vue,java,linux,ubuntu,vercel,git,github&perline=14" alt="Stack" />
 </p>
 
----
-
-### 🚀 Proyectos destacados
+## 🚀 Proyectos
 
 <table>
   <tr>
@@ -66,7 +83,7 @@
   <tr>
     <td colspan="2" valign="top">
       <h4>🏫 <a href="https://github.com/ingSaidGS/gestion-reserva-ambientes">Gestión de Predios y Reserva de Ambientes</a></h4>
-      <p>Sistema para gestionar predios, activos y reservas de ambientes de la Facultad Integral del Chaco. Desarrollo en equipo.</p>
+      <p>Sistema de predios, activos y reservas de ambientes de la FICH, con pagos por PagoFácil. Trabajo en equipo; mi parte: documentación PUDS/UML, base de datos en Supabase e integración de pagos.</p>
       <p>
         <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
         <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
@@ -78,7 +95,7 @@
 
 ---
 
-### 📊 Estadísticas
+## 📊 Estadísticas
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Julio7-7-7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Stats" />
@@ -97,7 +114,9 @@
 
 ---
 
-### 📫 Contacto
+## ✉️ Conectemos
+
+Si tenés un proyecto en mente, una oportunidad o simplemente querés charlar de tecnología, escribime:
 
 <p align="center">
   <a href="https://github.com/Julio7-7-7"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
