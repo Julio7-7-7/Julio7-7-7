@@ -33,7 +33,7 @@ Así recorre un requerimiento desde que llega hasta que la gente lo usa:
 2. 📋 **Lo organizo en Jira.** Cada requerimiento se vuelve una historia y avanza con Scrum y Kanban, metodologías que también implementé en la Unidad de Posgrado de la FICH.
 3. 💻 **Lo desarrollo y lo documento.** Backend, frontend y base de datos, con diagramas UML y PUDS.
 4. ✅ **Pasa por QA.** Una revisión independiente lo prueba y deja evidencia de que funciona.
-5. 🚀 **Lo publico sin interrumpir a nadie.** Cada cambio se despliega automáticamente desde Git a Railway y Vercel (despliegue continuo), con migraciones versionadas y un respaldo previo, para que la gente siga trabajando mientras el sistema se actualiza.
+5. 🚀 **Lo publico sin interrumpir a nadie.** El sistema corre en un servidor Ubuntu Server que implementé y administro en la unidad, y también se despliega automáticamente desde Git a Railway y Vercel. Cada actualización va con migraciones versionadas y un respaldo previo, para que la gente siga trabajando mientras el sistema se actualiza.
 6. 🤝 **Acompaño a los usuarios.** Doy soporte y capacito, porque un sistema sirve de verdad cuando la gente lo usa bien.
 
 ## 🛠️ Con qué trabajo
