@@ -16,24 +16,24 @@
 
 ## 👋 ¡Hola! Soy Julio
 
-Soy ingeniero de sistemas full stack. Hago sistemas web de punta a punta, trabajo también con servidores y calidad, y aprendo lo que haga falta en el camino.
+Soy ingeniero de sistemas full stack. Hago sistemas web de punta a punta, trabajo también con servidores y gestión de la calidad, y aprendo lo que haga falta en el camino.
 
 ## 🔭 En qué estoy ahora
 
 Desarrollo y mantengo el **sistema de gestión de la Unidad de Posgrado** de la Facultad Integral del Chaco (UAGRM), que hoy está en producción: inscripciones, admisión, notas, pagos y reportes de todos sus programas en un solo lugar.
 
 - **Mi rol:** desarrollo completo, desde la base de datos y la API hasta la interfaz y el despliegue.
-- **Además:** administro el servidor, doy soporte a los usuarios y facilito cursos en CICIS.
+- **Además:** administro el servidor, doy soporte a los usuarios y facilito cursos en el CICIS (Centro de Investigación y Capacitación en Informática y Sistemas).
 
 ## 💡 Cómo trabajo
 
 Así recorre un requerimiento desde que llega hasta que la gente lo usa:
 
 1. 🔍 **Entiendo el proceso real.** Antes de programar, veo cómo trabaja la oficina. Esto lo aprendí formándome en ISO 9001.
-2. 📋 **Lo organizo en Jira.** Cada requerimiento se vuelve una historia y avanza con Scrum y Kanban, que yo mismo implementé en la unidad.
+2. 📋 **Lo organizo en Jira.** Cada requerimiento se vuelve una historia y avanza con Scrum y Kanban, que implementé en la Unidad de Posgrado de la FICH.
 3. 💻 **Lo desarrollo y lo documento.** Backend, frontend y base de datos, con diagramas UML y PUDS.
 4. ✅ **Pasa por QA.** Una revisión independiente lo prueba y deja evidencia de que funciona.
-5. 🚀 **Lo llevo a producción con cuidado.** Con su migración, su respaldo y su checklist de despliegue.
+5. 🚀 **Lo publico sin interrumpir a nadie.** Despliego de forma controlada: los cambios en la base de datos van versionados y siempre hay un respaldo antes de actualizar.
 6. 🤝 **Acompaño a los usuarios.** Doy soporte y capacito, porque un sistema sirve de verdad cuando la gente lo usa bien.
 
 ## 🛠️ Con qué trabajo
@@ -56,7 +56,7 @@ Así recorre un requerimiento desde que llega hasta que la gente lo usa:
 
 ## 🚀 Proyectos destacados
 
-<p align="center"><img src="assets/card-postgrado.svg" width="100%" alt="Sistema de Gestión de Postgrado" /><br/><a href="https://github.com/Julio7-7-7/postgrado-backend"><img src="assets/btn-backend.svg" width="50%" alt="Ver Backend" /></a><a href="https://github.com/Julio7-7-7/posgrado-fich-frontend"><img src="assets/btn-frontend.svg" width="50%" alt="Ver Frontend" /></a></p>
+<p align="center"><img src="assets/pg-head.svg" width="100%" alt="Sistema de Gestión de Postgrado" /><br/><a href="https://github.com/Julio7-7-7/postgrado-backend"><img src="assets/btn-backend.svg" width="50%" alt="Ver Backend" /></a><a href="https://github.com/Julio7-7-7/posgrado-fich-frontend"><img src="assets/btn-frontend.svg" width="50%" alt="Ver Frontend" /></a><br/><img src="assets/pg-body.svg" width="100%" alt="11 módulos, más de 240 endpoints, JWT" /></p>
 
 <p align="center">
   <a href="https://github.com/Julio7-7-7/OdontoFICH"><img src="assets/card-odontofich.svg" width="49%" alt="OdontoFICH" /></a>
