@@ -50,7 +50,7 @@ Me estoy formando en ISO 9001 y eso cambió mi forma de programar: antes de escr
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🎓 Sistema de Gestión de Postgrado</h4>
+      <h4>🎓 <a href="https://github.com/Julio7-7-7/postgrado-backend">Sistema de Gestión de Postgrado</a></h4>
       <p>Plataforma de 11 módulos para la gestión académica de postgrado: API REST de más de 240 endpoints, JWT y permisos por rol.</p>
       <p>
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
@@ -59,7 +59,7 @@ Me estoy formando en ISO 9001 y eso cambió mi forma de programar: antes de escr
         <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" />
         <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
       </p>
-      <sub>🔒 Repositorio privado</sub>
+      <p>📂 <a href="https://github.com/Julio7-7-7/postgrado-backend"><b>Backend</b></a> · <a href="https://github.com/Julio7-7-7/posgrado-fich-frontend"><b>Frontend</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h4>🦷 <a href="https://github.com/Julio7-7-7/OdontoFICH">OdontoFICH</a></h4>
