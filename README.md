@@ -29,11 +29,11 @@ Desarrollo y mantengo el **sistema de gestión administrativa y académica de la
 
 Así recorre un requerimiento desde que llega hasta que la gente lo usa:
 
-1. 🔍 **Entiendo el proceso real.** Antes de programar, veo cómo trabaja la oficina. Esto lo aprendí formándome en ISO 9001.
-2. 📋 **Lo organizo en Jira.** Cada requerimiento se vuelve una historia y avanza con Scrum y Kanban, que implementé en la Unidad de Posgrado de la FICH.
+1. 🔍 **Entiendo el proceso real.** Antes de programar, veo cómo funciona el negocio y dónde se traba. La gestión de la calidad me enseñó que un buen sistema empieza por un buen proceso.
+2. 📋 **Lo organizo en Jira.** Cada requerimiento se vuelve una historia y avanza con Scrum y Kanban, metodologías que también implementé en la Unidad de Posgrado de la FICH.
 3. 💻 **Lo desarrollo y lo documento.** Backend, frontend y base de datos, con diagramas UML y PUDS.
 4. ✅ **Pasa por QA.** Una revisión independiente lo prueba y deja evidencia de que funciona.
-5. 🚀 **Lo publico sin interrumpir a nadie.** Despliego de forma controlada: los cambios en la base de datos van versionados y siempre hay un respaldo antes de actualizar.
+5. 🚀 **Lo publico sin interrumpir a nadie.** Cada cambio se despliega automáticamente desde Git a Railway y Vercel (despliegue continuo), con migraciones versionadas y un respaldo previo, para que la gente siga trabajando mientras el sistema se actualiza.
 6. 🤝 **Acompaño a los usuarios.** Doy soporte y capacito, porque un sistema sirve de verdad cuando la gente lo usa bien.
 
 ## 🛠️ Con qué trabajo
