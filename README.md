@@ -72,7 +72,7 @@ Me estoy formando en ISO 9001 y eso cambió mi forma de programar: antes de escr
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h4>🏫 <a href="https://github.com/ingSaidGS/gestion-reserva-ambientes">Gestión de Predios y Reserva de Ambientes</a></h4>
+      <h4>🏫 <a href="https://github.com/Julio7-7-7/gestion-reserva-ambientes">Gestión de Predios y Reserva de Ambientes</a></h4>
       <p>Sistema de predios, activos y reservas de ambientes de la FICH, con pagos por PagoFácil. Trabajo en equipo; mi parte: documentación PUDS/UML, base de datos en Supabase e integración de pagos.</p>
       <p>
         <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
