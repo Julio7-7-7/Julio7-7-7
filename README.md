@@ -27,10 +27,9 @@ Desarrollo y mantengo el **sistema de gestión de la Unidad de Posgrado** de la 
 
 ## 💡 Cómo trabajo
 
-- **La calidad también va en el código.** Me estoy formando en ISO 9001 y mucho de lo que aprendo lo termino aplicando al software. Por ejemplo, los procesos de la oficina ahora viven dentro del sistema.
-- **Si no está probado, no está listo.** Antes de que algo llegue a producción, pasa por una revisión de QA y queda la evidencia en Jira.
-- **Con producción no se juega.** Migraciones ordenadas, respaldos de la base de datos y un checklist antes de cada despliegue.
-- **Documento lo que hago,** con UML y PUDS, para que cualquiera pueda entenderlo y seguirlo después.
+Trabajo con Scrum y Kanban, que yo mismo implementé en la unidad donde trabajo. Cada requerimiento entra como una historia en Jira y sigue siempre el mismo camino: lo desarrollo, lo reviso y pasa por un QA independiente que deja evidencia de que funciona. Recién ahí llega a producción, con su migración, su respaldo y su checklist de despliegue.
+
+Me estoy formando en ISO 9001 y eso cambió mi forma de programar: antes de escribir código, entiendo cómo funciona el proceso real de la oficina, y después lo llevo al sistema. También documento con UML y PUDS, doy soporte a los usuarios y los capacito, porque un sistema sirve de verdad cuando la gente lo usa bien.
 
 ## 🛠️ Con qué trabajo
 
