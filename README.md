@@ -68,8 +68,6 @@ Así recorre un requerimiento desde que llega hasta que la gente lo usa:
 ## 📊 Estadísticas
 
 <p align="center">
-</p>
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Julio7-7-7&theme=tokyonight&hide_border=true" alt="Racha" />
 </p>
 
